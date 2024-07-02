@@ -45,6 +45,10 @@ https://github.com/c3nav/c3nav/issues/172
 
 # guide
 
+## API
+
+there is an API endpoint documentation/overview available at https://your-c3nav-domain.example.com/api/
+
 ## editor
 
 * https://your-c3nav-domain.example.com/editor/
