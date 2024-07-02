@@ -10,7 +10,7 @@ So for your usecase you may have to follow workarounds. Patches are welcome!
 
 getting help: 
 * we do try to help as our time and budget allows. but that's sadly not very much
-* you may also take a look at the [FOSDEM infrastructure repo](https://github.com/FOSDEM/infrastructure) about how they deploy [their c3nav instance](https://nav.fosdem.org/)
+* you may also take a inspiring look at the [FOSDEM infrastructure repo](https://github.com/FOSDEM/infrastructure) about how they deploy [their c3nav instance](https://nav.fosdem.org/). Please be aware that they are using an older version of c3nav, so some things may work differently.
 
 # setup
 
