@@ -23,7 +23,9 @@ getting help:
 
 ## install (full functional setup)
 
-currently no up to date instructions available.
+docker compose: https://github.com/c3nav/c3nav/tree/main/deployment/docker
+
+currently no complete and up to date instructions available.
 
 ## run server
 - `python manage.py runserver`
