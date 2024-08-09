@@ -15,9 +15,13 @@ getting help:
 # setup
 
 ## install (as local small instance)
+in the root folder
+- `python3 -m venv env`
 - `source ./env/bin/activate`
 - `pip install -r src/requirements/production.txt -r src/requirements/dev.txt`
 - `sudo apt install librsvg2-bin`
+
+in the src folder
 - `python manage.py migrate` (run database migration scripts; uses local sqlite by default)
 - `python manage.py createsuperuser` (creates your admin user)
 
