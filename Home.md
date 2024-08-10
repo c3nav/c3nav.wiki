@@ -46,6 +46,12 @@ svg_renderer=rsvg
 
 currently no complete and up to date instructions available.
 
+## configuration
+take a look at the available config options in https://github.com/c3nav/c3nav/blob/main/src/c3nav/settings.py
+
+- some can be set via environment variables
+- all can be set inside of the correct section in your config.cfg file 
+
 # guide
 
 ## start mapping
