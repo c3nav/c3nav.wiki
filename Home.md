@@ -14,7 +14,7 @@ getting help:
 
 # setup
 
-## install (as local small instance)
+## install (as local small instance without containers)
 in the root folder
 - `python3 -m venv env`
 - `source ./env/bin/activate`
@@ -25,29 +25,36 @@ in the src folder
 - `python manage.py migrate` (run database migration scripts; uses local sqlite by default)
 - `python manage.py createsuperuser` (creates your admin user)
 
-## install (full functional setup)
-
-docker compose: https://github.com/c3nav/c3nav/tree/main/deployment/docker
-
-currently no complete and up to date instructions available.
-
-## run server
+### run server
 - `python manage.py runserver`
 
-## start mapping
-Get a reference map/plan which you use a base for creating your map
-- `mv ../yourSourcePlan.png c3nav/src/data/sources/`
-- restart server
-- add image as source, try to use correct scaling
-Note: Enable direct editing before Adding/Editing the sources/layers. Else you get 500 errors.
-https://github.com/c3nav/c3nav/issues/172
-
-## render your changes
+### render your changes
 (as long as c3nav is not running full setup environment)
 - `python manage.py processupdates`
 - restart server
 
+
+## install (full functional setup)
+
+* docker compose: https://github.com/c3nav/c3nav/tree/main/deployment/docker
+  you may need to create a c3nav.cfg with currently at least the following config:
+```
+[c3nav]
+svg_renderer=rsvg
+```
+
+
+currently no complete and up to date instructions available.
+
 # guide
+
+## start mapping
+Get a reference map/plan which you use a base for creating your map and put it into the sources folder inside your data directory.
+- `mv ../yourSourcePlan.png c3nav/src/data/sources/`
+- restart server
+- add image as source, try to use correct scaling
+Note: Enable direct editing before Adding/Editing the sources/layers. Else you get a 500 server error due to a bug.
+https://github.com/c3nav/c3nav/issues/172
 
 ## API
 
@@ -56,7 +63,7 @@ there is an API endpoint documentation/overview available at https://your-c3nav-
 ## editor
 
 * https://your-c3nav-domain.example.com/editor/
-* [[map entity overview|map entities]]
+* [[map entities overview|map entities]]
 
 ### changesets
 
@@ -65,10 +72,10 @@ per user/device only one changeset can be active.
 
 If you edit the map and you don't have an active changeset, a new one will be automatically created and set active.
 
-If you finished editing you may submit your changeset, where it will be reviewd before it gets applied by an admin to get live.
+If you finished editing you may submit your changeset, where it will be reviewed before it gets applied by an admin to get live.
 After submission your changeset is locked against modification, but is still active for your session. If you want to continue editing, you must either redraw your submission or deactivate the changeset (so it stays submitted for review) and a new one for your next modifications will be create.
 
-### adding objects/pois
+### adding objects/POIs
 
 you first have to select the matching level and room before adding areas or other POI in it.
 
