@@ -4,17 +4,17 @@
 <dt>levels</dt>
 <dd>levels of the map. almost everything directly visible on the map belongs directly or indirectly to a level. see below for all level-related entities</dd>
 <dt>Location Group Categories and Location Groups</dt>
-<dd>location groups are used to set common settings of spaces, area, POIs etc. like label settings, title, color in the map. if its searchable or can be used to describe the position of a user.</dd>
+<dd>location groups are used to logically group spaces, area, POIs etc. and set things like color in the map.</dd>
 <dt>Dynamic locations</dt>
 <dd>special feature: users can create dynamic location and update their live location, can be used for constantly moving objects like projects/POIs on wheels.</dd>
 <dt>Way Types</dt>
 <dd></dd>
 <dt>Access Restrictions and Access Restriction Groups</dt>
-<dd></dt>
+<dd>most entity can be assigned to one access restriction. Depending on the rights of the user their visiblity is determined</dt>
 <dt>Label Settings</dt>
 <dd>settings how and when to display labels of e.g. areas and POIs in different zoom levels</dd>
 <dt>Sources</dt>
-<dd>used to configure source files, used as reference background image while mapping</dd>
+<dd>used to configure source files, used as reference background image while mapping.</dd>
 </dl>
 
 ## level-related entities
